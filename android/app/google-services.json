@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "97969583629",
+    "firebase_url": "https://todo-flutter-app-c2ca2-default-rtdb.firebaseio.com",
+    "project_id": "todo-flutter-app-c2ca2",
+    "storage_bucket": "todo-flutter-app-c2ca2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:97969583629:android:16cb53d134ec9093828744",
+        "android_client_info": {
+          "package_name": "com.example.to_doapk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "97969583629-504gu2m4rjn01pofd1lq1mo0rslj6led.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.to_doapk",
+            "certificate_hash": "88a9bb294e1c99688f0719f051ab06dab4c3e07c"
+          }
+        },
+        {
+          "client_id": "97969583629-gppj7klf7iueb2utgfies75k3nfrarh5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_FpePprHUQQatdjz6B0dw-ih3r0qNnjk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "97969583629-gppj7klf7iueb2utgfies75k3nfrarh5.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "97969583629-9e82rvejvb3firi85gssc094n4tql6b7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.toDoapk"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

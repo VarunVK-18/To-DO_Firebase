@@ -57,3 +57,12 @@ Users can securely sign up / log in and manage their tasks (add, edit, delete, m
 1. Clone the repo  
    ```bash
    git clone https://github.com/VarunVK-18/To-DO_Firebase.git
+   ```
+2. Install dependencies
+   ```bash
+   flutter pub get
+   ```
+3. Run the app
+   ```bash
+   flutter run
+   ```
